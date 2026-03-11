@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Ayu Irhamma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">Ayu Irhamma.</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#hero" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#about" class="hover:text-blue-600 transition">Tentang</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Keahlian</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition">Portofolio</a>
+                <a href="#contact" class="hover:text-blue-600 transition font-semibold text-blue-600">Kontak Saya</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 px-6 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+            <div class="md:w-1/2 space-y-8 text-center md:text-left">
+                <div class="space-y-4">
+                    <h2 class="text-blue-600 font-semibold tracking-widest uppercase text-sm">Halo, Saya</h2>
+                    <h1 class="text-5xl md:text-7xl font-bold text-gray-900 leading-tight">Ayu Irhamma</h1>
+                    <p class="text-xl text-gray-600 leading-relaxed max-w-lg mx-auto md:mx-0">
+                        Ayu Irhamma adalah pribadi yang kreatif dan terus berkembang, dengan semangat untuk belajar, berkarya, dan menciptakan sesuatu yang bermakna melalui setiap pengalaman dan proyek yang dijalani.
+                    </p>
+                </div>
+                <div class="pt-4 flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#portfolio" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Lihat Proyek Saya</a>
+                    <a href="#contact" class="border-2 border-gray-200 px-8 py-4 rounded-xl font-bold hover:bg-gray-50 transition">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="relative w-72 h-72 md:w-[450px] md:h-[550px] mx-auto overflow-hidden rounded-3xl shadow-2xl">
+                    <img src="WhatsApp Image 2026-03-11 at 19.29.58.jpeg" alt="Ayu Irhamma" class="w-full h-full object-cover">
+                </div>
+                <!-- Decorative element -->
+                <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-blue-100 rounded-full -z-10 hidden md:block"></div>
+                <div class="absolute -top-6 -left-6 w-24 h-24 bg-gray-100 rounded-full -z-10 hidden md:block"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-gray-50 px-6">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <div class="text-center space-y-4">
+                <h2 class="text-4xl font-bold">Tentang Saya</h2>
+                <div class="w-16 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="text-lg text-gray-600 space-y-8 leading-relaxed text-center">
+                <p>
+                    Saya adalah seorang software engineer yang berfokus pada pembuatan produk digital berkualitas tinggi. Perjalanan saya didorong oleh komitmen terhadap keunggulan teknis dan pemahaman mendalam tentang kebutuhan pengguna. Saya berkembang dalam lingkungan kolaboratif di mana saya dapat memanfaatkan keterampilan pemecahan masalah saya untuk membangun solusi yang berdampak.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 pt-8">
+                    <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">2+</div>
+                        <div class="text-sm text-gray-500 font-medium">Tahun Pengalaman</div>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">15+</div>
+                        <div class="text-sm text-gray-500 font-medium">Proyek Selesai</div>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100 col-span-2 md:col-span-1">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">100%</div>
+                        <div class="text-sm text-gray-500 font-medium">Komitmen</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center space-y-4">
+                <h2 class="text-4xl font-bold">Keahlian Teknis</h2>
+                <div class="w-16 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- HTML -->
+                <div class="group p-10 bg-white border-2 border-gray-50 rounded-3xl text-center hover:border-blue-100 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                        <span class="text-2xl font-bold italic">H</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">HTML5</h3>
+                    <p class="text-gray-500 text-sm">Struktur Semantik</p>
+                </div>
+                <!-- CSS -->
+                <div class="group p-10 bg-white border-2 border-gray-50 rounded-3xl text-center hover:border-blue-100 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                        <span class="text-2xl font-bold italic">C</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">CSS3</h3>
+                    <p class="text-gray-500 text-sm">Tailwind & Desain Responsif</p>
+                </div>
+                <!-- JavaScript -->
+                <div class="group p-10 bg-white border-2 border-gray-50 rounded-3xl text-center hover:border-blue-100 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                        <span class="text-2xl font-bold italic">J</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">JavaScript</h3>
+                    <p class="text-gray-500 text-sm">Logika ES6+ Modern</p>
+                </div>
+                <!-- UI/UX -->
+                <div class="group p-10 bg-white border-2 border-gray-50 rounded-3xl text-center hover:border-blue-100 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                        <span class="text-2xl font-bold italic">D</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Desain UI/UX</h3>
+                    <p class="text-gray-500 text-sm">Desain Pengalaman Pengguna</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-32 bg-gray-50 px-6">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center space-y-4">
+                <h2 class="text-4xl font-bold">Proyek Unggulan</h2>
+                <div class="w-16 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Project 1 -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800" alt="Proyek E-Commerce" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="text-2xl font-bold">Platform E-Commerce</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Pengalaman belanja canggih dengan UI modern dan interaksi yang mulus.</p>
+                        <div class="flex gap-2 pt-2">
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">React</span>
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Proyek Analytics" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="text-2xl font-bold">Pusat Analisis Data</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Visualisasi pola data kompleks dengan grafik dan dashboard interaktif.</p>
+                        <div class="flex gap-2 pt-2">
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">Vue.js</span>
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800" alt="Proyek Aplikasi Sosial" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="text-2xl font-bold">Jaringan Koneksi</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Aplikasi jejaring sosial yang fokus pada komunitas dan konektivitas waktu nyata.</p>
+                        <div class="flex gap-2 pt-2">
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">Node.js</span>
+                            <span class="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 bg-blue-50 text-blue-600 rounded-full">Socket.io</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="space-y-12">
+                    <div class="space-y-6 text-center md:text-left">
+                        <h2 class="text-5xl font-bold text-gray-900 leading-tight">Mari Membangun Sesuatu yang <span class="text-blue-600">Hebat</span> Bersama</h2>
+                        <p class="text-lg text-gray-600 max-w-md mx-auto md:mx-0">Punya proyek atau sekadar ingin berbincang? Hubungi saya melalui email atau media sosial.</p>
+                    </div>
+                    <div class="space-y-8">
+                        <a href="mailto:ayuirhamma@gmail.com" class="flex items-center gap-6 group">
+                            <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Email Saya</h4>
+                                <p class="text-blue-600 font-medium">ayuirhamma@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ayu-irhamma-2a17053b6/" target="_blank" class="flex items-center gap-6 group">
+                            <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">LinkedIn</h4>
+                                <p class="text-blue-600 font-medium">Terhubung dengan saya</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white p-10 md:p-14 rounded-[3rem] shadow-2xl shadow-blue-100 border border-gray-50">
+                    <form action="https://formspree.io/f/ayuirhamma@gmail.com" method="POST" class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-gray-700 ml-1">Nama Lengkap</label>
+                            <input type="text" name="name" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border-2 border-transparent focus:border-blue-600 focus:bg-white focus:outline-none transition duration-300" placeholder="Nama Anda">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-gray-700 ml-1">Alamat Email</label>
+                            <input type="email" name="email" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border-2 border-transparent focus:border-blue-600 focus:bg-white focus:outline-none transition duration-300" placeholder="email@anda.com">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-gray-700 ml-1">Pesan</label>
+                            <textarea name="message" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border-2 border-transparent focus:border-blue-600 focus:bg-white focus:outline-none transition duration-300 h-40 resize-none" placeholder="Ceritakan tentang proyek Anda..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-5 rounded-2xl font-bold text-lg hover:bg-blue-700 hover:scale-[1.02] active:scale-[0.98] transition duration-300 shadow-xl shadow-blue-100">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-gray-100 px-6 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-2xl font-bold text-blue-600">Ayu Irhamma.</div>
+            <p class="text-gray-500 font-medium">&copy; 2024 Dibuat dengan ❤️ oleh Ayu Irhamma.</p>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-400 hover:text-blue-600 transition">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-blue-600 transition">GitHub</a>
+                <a href="#" class="text-gray-400 hover:text-blue-600 transition">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
